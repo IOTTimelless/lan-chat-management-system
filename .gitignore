@@ -1,0 +1,9 @@
+tcp/server
+tcp/client
+udp/udp_chat
+*.o
+*.log
+core
+core.*
+.vscode/
+.idea/
